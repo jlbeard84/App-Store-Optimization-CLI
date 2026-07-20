@@ -38,6 +38,7 @@ describe("aso-env", () => {
     );
     expect(ASO_ENV.dashboardHost).toBe("127.0.0.1");
     expect(ASO_ENV.dashboardPort).toBe(3456);
+    expect(ASO_ENV.minPopularityFloor).toBe(6);
   });
 
   it("parses optional ASO runtime env settings", () => {

@@ -56,6 +56,7 @@ Most common variables:
 - `ASO_KEYWORD_ENRICHMENT_CONCURRENCY`
 - `ASO_DASHBOARD_HOST` (default `127.0.0.1`; set to `0.0.0.0` or `::` to expose on the network)
 - `ASO_DASHBOARD_PORT` (default `3456`)
+- `ASO_MIN_POPULARITY_FLOOR` (default `6`; lowers the MCP `minPopularity` schema floor for niches where index terms cluster below 6)
 
 Runtime files are local under `~/.aso`:
 - `aso-db.sqlite`
